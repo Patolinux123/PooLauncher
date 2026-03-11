@@ -1,0 +1,1 @@
+Working on linux support and doing all the app code again! (im mentally stable = false)
